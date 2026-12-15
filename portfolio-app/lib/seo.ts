@@ -55,8 +55,10 @@ const PERSON = {
   "@type": "Person",
   "@id": PERSON_ID,
   name: profile.name,
+  alternateName: profile.alternateNames,
   givenName: profile.givenName,
   familyName: profile.familyName,
+  additionalName: "Oscar",
   url: profile.siteUrl,
   // The BeachLens address is the one published in structured data: it ties
   // the person to the company's domain and keeps the personal inbox out of
