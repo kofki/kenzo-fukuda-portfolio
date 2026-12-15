@@ -4,6 +4,9 @@ export const profile: Profile = {
   name: "Kenzo Fukuda",
   givenName: "Kenzo",
   familyName: "Fukuda",
+  // Schema-only. Lets Google tie records that use the full legal name (UF,
+  // legal filings) to this entity without changing the public name.
+  alternateNames: ["Kenzo Oscar Fukuda", "Kenzo Oscar Fukuda Koike"],
   role: "Software Engineer",
   jobTitle: "Co-Founder & CTO",
   headline: "Co-Founder & CTO of BeachLens",

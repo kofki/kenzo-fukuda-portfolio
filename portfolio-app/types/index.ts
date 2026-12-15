@@ -63,6 +63,11 @@ export interface Profile {
   name: string;
   givenName: string;
   familyName: string;
+  /**
+   * Longer legal forms of the name, for schema.org alternateName only. They
+   * never appear in visible text; every title and byline stays "Kenzo Fukuda".
+   */
+  alternateNames: string[];
   role: string;
   /** Position only, for schema.org jobTitle: "Co-Founder & CTO". */
   jobTitle: string;
